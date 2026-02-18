@@ -72,6 +72,7 @@ function App() {
         <Route path="/" element={<LandingPage />} />
         <Route path="/about" element={<About />} />
         <Route path="/price" element={<PricingPage />} />
+        {/* <Route path="/problems" element={<Problems />} /> */}
 
         <Route
           path="/dashboard"

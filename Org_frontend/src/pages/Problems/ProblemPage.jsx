@@ -69,7 +69,7 @@ const ProblemPage = () => {
   } = useSelector((state) => state.currentProblem);
 
   // Local UI state
-  const [selectedLanguage, setSelectedLanguage] = useState("javascript");
+  const [selectedLanguage, setSelectedLanguage] = useState("c++");
   const [code, setCode] = useState("");
   const [activeLeftTab, setActiveLeftTab] = useState("description");
 

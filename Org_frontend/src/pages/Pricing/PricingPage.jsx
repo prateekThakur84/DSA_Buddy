@@ -232,7 +232,7 @@ const PricingPage = () => {
                   animate={{ height: expandedFAQ === item.id ? "auto" : 0 }}
                   className="overflow-hidden"
                 >
-                  <div className="px-5 pb-4 pt-0 text-slate-400 text-xs leading-relaxed border-t border-slate-800/50 mt-1 pt-3">
+                  <div className="px-5 pb-4  text-slate-400 text-xs leading-relaxed border-t border-slate-800/50 mt-1 pt-3">
                     {item.answer}
                   </div>
                 </motion.div>
