@@ -7,8 +7,8 @@ const redisClient = createClient({
   username: 'default',
   password: process.env.REDIS_PASS,
   socket: {
-    host: 'redis-19389.crce263.ap-south-1-1.ec2.cloud.redislabs.com',
-    port: 19389,
+    host: 'redis-19112.crce263.ap-south-1-1.ec2.cloud.redislabs.com',
+    port: 19112,
     reconnectStrategy: (retries) => {
       if (retries > 10) {
         console.error('❌ Redis: Too many reconnection attempts');
